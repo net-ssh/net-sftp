@@ -25,7 +25,7 @@ module Net; module SFTP
     attr_reader :type
 
     # The callback (if any) associated with this request. When the response
-    # is recieved for this request, the callback will be invoked.
+    # is received for this request, the callback will be invoked.
     attr_reader :callback
 
     # The hash of properties associated with this request. Properties allow
